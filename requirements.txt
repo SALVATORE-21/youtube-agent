@@ -1,0 +1,16 @@
+# ─── Core Dependencies ──────────────────────────────────────
+openai>=1.30.0
+elevenlabs>=1.5.0
+moviepy>=1.0.3
+python-dotenv>=1.0.1
+
+# ─── Media & Image Processing ──────────────────────────────
+Pillow>=10.3.0
+numpy>=1.26.0
+
+# ─── CLI ────────────────────────────────────────────────────
+rich>=13.7.0
+click>=8.1.7
+
+# ─── HTTP (used by ElevenLabs fallback) ─────────────────────
+requests>=2.31.0
